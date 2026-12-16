@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "Segmento destacado";
 "sb_filler" = "Segmento de relleno";
 
-"SegmentDetected" = "%@ detectado";
+"SegmentDetected" = "%@ detectado.\n%@";
 "SegmentSkipped" = "%@ ha sido omitido";
 "SkippedToSegment" = "Saltado al %@";
 "SkipSegment" = "Omitir";
@@ -630,7 +630,7 @@
 "Disable" = "Desactivar";
 "Disabled" = "Desactivado";
 "PlaybackSpeed" = "Velocidad de reproducción";
-"SpeedPreserved" = "Velocidad conservada";
+"SpeedPreserved" = "Velocidad fijada en %@";
 "ResetSpeed" = "Restablecer";
 
 "Toast.Brightness" = "Brillo";
@@ -730,3 +730,19 @@
 "Conflicts.CloseYT" = "Cerrar YouTube";
 
 "DonationReminder" = "Tu apoyo ayuda a mejorar YouTube Plus.\n\nPuedes contribuir o elegir desactivar estas notificaciones en los ajustes de YouTube Plus. ¡Gracias💜!";
+
+/* YTLite settings, tabs and alerts */
+"General" = "General";
+"Advanced" = "Avanzado";
+"Version" = "Versión";
+"About" = "Acerca de";
+"SelectQuality" = "Seleccionar calidad";
+"Home" = "Inicio";
+"Explore" = "Explorar";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "Suscripciones";
+"Library" = "Biblioteca";
+"TabIsHidden" = "Una pestaña oculta no se puede seleccionar como página de inicio";
+"CopyVideoInfo" = "Copiar información del vídeo";
+"AdvancedModeReminder" = "%@ ahora muestra un conjunto simplificado de opciones. ¿Quieres activar el modo avanzado para ver todos los ajustes?\n\nPuedes cambiarlo más tarde en %@ → %@.";
+"%@: %@" = "%@: %@";

@@ -730,3 +730,19 @@
 "Conflicts.CloseYT" = "Close YouTube";
 
 "DonationReminder" = "Your support helps to make YouTube Plus even better.\n\nYou can contribute or choose to disable these notifications in the YouTube Plus settings. Thank you💜";
+
+/* YTLite settings, tabs and alerts */
+"General" = "General";
+"Advanced" = "Advanced";
+"Version" = "Version";
+"About" = "About";
+"SelectQuality" = "Select quality";
+"Home" = "Home";
+"Explore" = "Explore";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "Subscriptions";
+"Library" = "Library";
+"TabIsHidden" = "A hidden tab can't be selected as the startup page";
+"CopyVideoInfo" = "Copy video information";
+"AdvancedModeReminder" = "%@ now shows a simplified set of options. Do you want to enable Advanced mode to see all settings?\n\nYou can change this later in %@ → %@.";
+"%@: %@" = "%@: %@";

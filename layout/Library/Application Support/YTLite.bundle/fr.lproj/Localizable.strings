@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "Highlight";
 "sb_filler" = "Segment de remplissage";
 
-"SegmentDetected" = "%@ detected.\n%@";
+"SegmentDetected" = "%@ détecté.\n%@";
 "SegmentSkipped" = "%@ has been skipped";
 "SkippedToSegment" = "Jumped to %@";
 "SkipSegment" = "Would you like to skip the segment?";
@@ -630,7 +630,7 @@
 "Disable" = "Désactiver";
 "Disabled" = "Désactivé";
 "PlaybackSpeed" = "Vitesse de lecture";
-"SpeedPreserved" = "Speed locked at %@";
+"SpeedPreserved" = "Vitesse verrouillée à %@";
 "ResetSpeed" = "Réinitialiser";
 
 "Toast.Brightness" = "Luminosité";
@@ -731,6 +731,22 @@
 
 "DonationReminder" = "Votre soutien aide à rendre YouTube Plus encore meilleur.\n\nVous pouvez contribuer ou choisir de désactiver ces notifications dans les paramètres de YouTube Plus. Merci💜";
 
+/* YTLite settings, tabs and alerts */
+"General" = "Général";
+"Advanced" = "Avancé";
+"Version" = "Version";
+"About" = "À propos";
+"SelectQuality" = "Choisir la qualité";
+"Home" = "Accueil";
+"Explore" = "Explorer";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "Abonnements";
+"Library" = "Bibliothèque";
+"TabIsHidden" = "Un onglet masqué ne peut pas être choisi comme page de démarrage";
+"CopyVideoInfo" = "Copier les informations de la vidéo";
+"AdvancedModeReminder" = "%@ affiche désormais un ensemble simplifié d'options. Voulez-vous activer le mode avancé pour voir tous les paramètres ?\n\nVous pourrez le modifier plus tard dans %@ → %@.";
+"%@: %@" = "%@ : %@";
+
 /* Old localizations (commented out for reference)
 "ExtraSpeedOptions" = "Options de vitesse supplémentaires";
 "ExtraSpeedOptionsDesc" = "Ajoute des options de vitesse de lecture supplémentaires au menu de vitesse.";
@@ -744,3 +760,4 @@
 "PremiumYTLogo" = "Afficher le logo YouTube Premium";
 "PremiumYTLogoDesc" = "Affiche le logo YouTube Premium dans la barre de navigation.";
 "SpeedLocation" = "Emplacement d'activation";
+*/

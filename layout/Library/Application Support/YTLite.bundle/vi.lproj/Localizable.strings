@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "phân đoạn nổi bật";
 "sb_filler" = "phân đoạn thêm thắt";
 
-"SegmentDetected" = "Đã phát hiện %@";
+"SegmentDetected" = "Đã phát hiện %@.\n%@";
 "SegmentSkipped" = "Đã bỏ qua %@";
 "SkippedToSegment" = "Đã chuyển đến %@";
 "SkipSegment" = "Bỏ qua";
@@ -630,7 +630,7 @@
 "Disable" = "Tắt";
 "Disabled" = "Tắt";
 "PlaybackSpeed" = "Tốc độ phát";
-"SpeedPreserved" = "Đã giữ tốc độ";
+"SpeedPreserved" = "Đã khóa tốc độ ở %@";
 "ResetSpeed" = "Đặt lại";
 
 "Toast.Brightness" = "Độ sáng";
@@ -731,6 +731,22 @@
 
 "DonationReminder" = "Sự hỗ trợ của bạn sẽ giúp YouTube Plus ngày một tốt hơn.\n\nBạn có thể chọn quyên góp ngay hoặc tắt thông báo này trong cài đặt YouTube Plus. Cảm ơn bạn💜";
 
+/* YTLite settings, tabs and alerts */
+"General" = "Chung";
+"Advanced" = "Nâng cao";
+"Version" = "Phiên bản";
+"About" = "Giới thiệu";
+"SelectQuality" = "Chọn chất lượng";
+"Home" = "Trang chủ";
+"Explore" = "Khám phá";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "Đăng ký";
+"Library" = "Thư viện";
+"TabIsHidden" = "Không thể chọn tab đã ẩn làm trang khởi động";
+"CopyVideoInfo" = "Sao chép thông tin video";
+"AdvancedModeReminder" = "%@ hiện chỉ hiển thị các tùy chọn cơ bản. Bạn có muốn bật chế độ nâng cao để xem tất cả cài đặt không?\n\nBạn có thể thay đổi sau trong %@ → %@.";
+"%@: %@" = "%@: %@";
+
 /* Old localizations (commented out for reference)
 "ExtraSpeedOptions" = "Bổ sung lựa chọn tốc độ";
 "ExtraSpeedOptionsDesc" = "Thêm các lựa chọn tốc độ bổ sung vào menu trình phát.";
@@ -746,3 +762,4 @@
 "SpeedLocation" = "Vị trí khu vực thao tác";
 "TabIsHidden" = "Không thể chọn tab đã ẩn làm trang khởi động";
 "TabIsStartupTab" = "Không thể ẩn tab đã chọn làm trang khởi động";
+*/

@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "精彩片段";
 "sb_filler" = "灌水片段";
 
-"SegmentDetected" = "检测到 %@";
+"SegmentDetected" = "检测到 %@。\n%@";
 "SegmentSkipped" = "%@ 已被跳过";
 "SkippedToSegment" = "已跳过 %@";
 "SkipSegment" = "跳过";
@@ -630,7 +630,7 @@
 "Disable" = "禁用";
 "Disabled" = "已禁用";
 "PlaybackSpeed" = "播放速度";
-"SpeedPreserved" = "速度保持";
+"SpeedPreserved" = "速度已锁定为 %@";
 "ResetSpeed" = "重置";
 
 "Toast.Brightness" = "亮度";
@@ -730,3 +730,19 @@
 "Conflicts.CloseYT" = "关闭 YouTube";
 
 "DonationReminder" = "您的支持能让 YouTube Plus 变得更好。\n\n您可以在 YouTube Plus 设置中选择捐赠或选择关闭这些通知。谢谢💜";
+
+/* YTLite settings, tabs and alerts */
+"General" = "通用";
+"Advanced" = "高级";
+"Version" = "版本";
+"About" = "关于";
+"SelectQuality" = "选择画质";
+"Home" = "首页";
+"Explore" = "探索";
+"ShortsTab" = "短视频";
+"Subscriptions" = "订阅";
+"Library" = "媒体库";
+"TabIsHidden" = "已隐藏的标签页无法设为启动页";
+"CopyVideoInfo" = "复制视频信息";
+"AdvancedModeReminder" = "%@ 现在仅显示简化的选项。是否启用高级模式以查看所有设置？\n\n你可以稍后在 %@ → %@ 中更改。";
+"%@: %@" = "%@：%@";
