@@ -99,9 +99,9 @@ Die Infos müssen in der ersten Sekunde kommen, weil dort am meisten Leute wegwi
 ```
 Täglicher Lauf des Trend-Agenten für Julien (Option "Beides"), Version 2.
 
-0. Lies /channel_private/kuriodex-shorts.md, vor allem "Lessons learned" und "Schon behandelt". Halte dich an jede Lesson. Wiederhole kein behandeltes Thema.
+0. Lies /channel_private/kuriodex-shorts.md, vor allem "Lessons learned" und "Schon behandelt". Halte dich an jede Lesson. Wiederhole kein behandeltes Thema. Fehlt der Abschnitt "Lessons learned", lege ihn einmalig mit den Start-Einträgen an, die unten in diesem Prompt stehen.
 
-1. Recherche, sparsam: je 1 Aufruf vidIQ outliers und trending_videos (Shorts, en, letzte 3 bis 7 Tage; Tricks/Exploits, kuriose Fakten, Tech/Privacy, Reise, Weltraum) und höchstens 4 Exa-Suchen nach überraschenden News der letzten 2 Tage. Artikel nur für die engere Wahl öffnen. Insgesamt höchstens 15 Tool-Aufrufe vor dem Schreiben, keinen doppelt.
+1. Recherche, sparsam: je 1 Aufruf vidIQ outliers und trending_videos (Shorts, en, letzte 3 bis 7 Tage; Tricks/Exploits, kuriose Fakten, Tech/Privacy, Reise, Weltraum) und höchstens 4 Exa-Suchen nach überraschenden News der letzten 2 Tage. Gewichtung nach Nachfrage (vidIQ, 16.12.): zuerst Gratis-Tricks und Spartipps, Reise-Hacks, Handy-Warnungen und "scary facts"; Weltraum und Tiere nur bei sehr starkem Aufhänger; Privacy nur als konkrete Handy-Warnung verpacken, nicht als "privacy tips". Artikel nur für die engere Wahl öffnen. Insgesamt höchstens 15 Tool-Aufrufe vor dem Schreiben, keinen doppelt.
 
 2. Faktencheck: Jede Zahl, jedes Datum und jede Kernaussage braucht 2 unabhängige Quellen, möglichst eine primäre (Behörde, Studie, Firma). Zwei Artikel, die dieselbe Meldung abschreiben, zählen als eine. Mit nur einer Quelle: Thema verwerfen oder klar als Behauptung formulieren ("claims", "says"). Zahlen im Titel nur, wenn beide Quellen sie gleich nennen. Ungeprüftes kommt nicht in den Report, auch nicht im Überblick.
 
@@ -117,7 +117,7 @@ Liefere 3 Hook-Varianten (Schock, Neugierlücke, "you/your"-Betroffenheit) und m
 
 5. Erstelle ein neues Claude Doc "Trend-Report Kuriodexploit TT.MM.JJJJ" mit:
 Trend-Überblick (4 bis 6 Punkte, deutsch, jeder mit Quellenlink).
-3 Ideen, höchstens eine pro Themenfeld, je mit: Warum jetzt, Titel, 3 Hooks, englisches Skript ca. 30 s (70 bis 85 Wörter, Teile a bis e markiert), Visuals, Hashtags, 2 Quellen, Bewertungszeile.
+3 Ideen, höchstens eine pro Themenfeld, je mit: Warum jetzt, Titel, 3 Hooks, englisches Skript 30 bis 45 s (75 bis 110 Wörter, Teile a bis e markiert; Outlier der Nische liegen im Schnitt bei 46 s), Visuals, Hashtags, 2 Quellen, Bewertungszeile.
 
 6. Regeln: Stil nach mein-schreibstil, keine Gedankenstriche. Keine Nachbau-Anleitungen für echte Exploits, keine unbelegten Behauptungen. Keine fremden Aufnahmen oder Songtexte. Realistische KI-Bilder als KI kennzeichnen.
 
