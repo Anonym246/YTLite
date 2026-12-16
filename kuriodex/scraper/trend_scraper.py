@@ -177,8 +177,7 @@ def _throttle(url: str) -> None:
     _last_request[host] = time.monotonic()
 
 
-def http_get(url: str) -> bytes:
-    """GET mit eigenem User-Agent, 15 s Timeout und max. 1 Request/s pro Host."""
+def _get_once(url: str) -> bytes:
     _throttle(url)
     headers = {"User-Agent": USER_AGENT, "Accept": "*/*"}
     if requests is not None:
@@ -188,6 +187,36 @@ def http_get(url: str) -> bytes:
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:  # noqa: S310
         return resp.read()
+
+
+def _status_and_retry_after(exc: Exception) -> tuple[int | None, str | None]:
+    resp = getattr(exc, "response", None)  # requests
+    if resp is not None:
+        return resp.status_code, resp.headers.get("Retry-After")
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code, exc.headers.get("Retry-After")
+    return None, None
+
+
+def http_get(url: str) -> bytes:
+    """GET mit eigenem User-Agent, 15 s Timeout und max. 1 Request/s pro Host.
+
+    Bei 429/503 wird genau einmal nach einer Pause (Retry-After, max. 30 s) erneut versucht.
+    """
+    try:
+        return _get_once(url)
+    except Exception as exc:
+        status, retry_after = _status_and_retry_after(exc)
+        if status not in (429, 503):
+            raise
+        try:
+            wait = min(30.0, float(retry_after)) if retry_after else 10.0
+        except ValueError:
+            wait = 10.0
+        print(f"  [{status}] {urllib.parse.urlparse(url).netloc}: warte {wait:.0f} s und versuche es einmal erneut",
+              file=sys.stderr)
+        time.sleep(wait)
+        return _get_once(url)
 
 
 def http_json(url: str):
