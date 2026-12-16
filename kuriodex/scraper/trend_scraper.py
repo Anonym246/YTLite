@@ -456,18 +456,45 @@ def normalize_title(title: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
+GENERIC_WORDS = set("""
+a an the of in on at to for from with and or but is are was were be been may might can could
+will would has have had this that these those it its their our we you they he she new first
+scientists researchers study discover discovers discovered discovery find finds found reveal
+reveals revealed world worlds oldest known never seen before ever record years year million
+billion just how why what when where who after over into about more most than like says said
+""".split())
+
+
+def content_tokens(title: str) -> set[str]:
+    toks = set()
+    for t in normalize_title(title).split():
+        if len(t) < 3 or t in GENERIC_WORDS:
+            continue
+        toks.add(t[:-1] if t.endswith("s") and len(t) > 4 else t)
+    return toks
+
+
+def is_similar(a: str, b: str, threshold: float = 0.8) -> bool:
+    """difflib ratio > threshold, zusaetzlich gleiche Story mit anderer Formulierung."""
+    na, nb = normalize_title(a), normalize_title(b)
+    if difflib.SequenceMatcher(None, na, nb).ratio() > threshold:
+        return True
+    ta, tb = content_tokens(a), content_tokens(b)
+    shared = ta & tb
+    return len(shared) >= 3 and len(shared) / max(min(len(ta), len(tb)), 1) >= 0.6
+
+
 def dedupe(items: list[Item], threshold: float = 0.8) -> list[Item]:
     """Behaelt pro aehnlichem Titel (difflib ratio > threshold) das beste Item."""
     kept: list[tuple[str, Item]] = []
     for it in sorted(items, key=lambda x: x.score, reverse=True):
-        norm = normalize_title(it.title)
         dup = None
-        for knorm, k in kept:
-            if difflib.SequenceMatcher(None, norm, knorm).ratio() > threshold:
+        for _, k in kept:
+            if is_similar(it.title, k.title, threshold):
                 dup = k
                 break
         if dup is None:
-            kept.append((norm, it))
+            kept.append((it.title, it))
         elif it.source not in dup.also_in and it.source != dup.source:
             dup.also_in.append(it.source)
     return [k for _, k in kept]
@@ -661,6 +688,8 @@ def collect(sources: set[str], hn_limit: int) -> tuple[list[Item], dict]:
             print(f"  ok    {name:<38} {len(got):>4} Items ({time.monotonic() - t0:.1f} s)")
         except Exception as exc:  # eine kaputte Quelle bricht den Lauf nicht ab
             msg = f"{type(exc).__name__}: {str(exc)[:120]}"
+            if name.startswith("reddit") and "403" in msg:
+                msg += " | Reddit sperrt oft Cloud-, Server- und VPN-IPs, vom Heim-PC meist ok"
             stats[name] = {"status": f"Fehler ({msg})", "items": 0}
             print(f"  FEHL  {name:<38} {msg}")
     return all_items, stats

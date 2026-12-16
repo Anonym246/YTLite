@@ -1,0 +1,824 @@
+{
+  "generated_at": "2026-12-16T10:34:33+00:00",
+  "hours": 48,
+  "sources": [
+    "gnews",
+    "hn",
+    "reddit",
+    "rss"
+  ],
+  "total_items": 960,
+  "in_window": 240,
+  "after_filter": 208,
+  "covered_file": "/home/user/YTLite/kuriodex/scraper/covered.txt",
+  "covered_dropped": [
+    {
+      "keyword": "exomoon",
+      "title": "Did Astronomers Find the First Known Moons Beyond Our Solar System? New Detections Point to the 'Best Exomoon Candidates to Date'"
+    }
+  ],
+  "source_stats": {
+    "reddit/r/todayilearned": {
+      "status": "Fehler (HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/todayilearned/top.json?t=day&limit=50)",
+      "items": 0
+    },
+    "reddit/r/space": {
+      "status": "Fehler (HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/space/top.json?t=day&limit=50)",
+      "items": 0
+    },
+    "reddit/r/science": {
+      "status": "Fehler (HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/science/top.json?t=day&limit=50)",
+      "items": 0
+    },
+    "reddit/r/interestingasfuck": {
+      "status": "Fehler (HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/interestingasfuck/top.json?t=day&limit=50)",
+      "items": 0
+    },
+    "reddit/r/LifeProTips": {
+      "status": "Fehler (HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/LifeProTips/top.json?t=day&limit=50)",
+      "items": 0
+    },
+    "hackernews": {
+      "status": "ok",
+      "items": 40
+    },
+    "rss/phys.org": {
+      "status": "ok",
+      "items": 30
+    },
+    "rss/ScienceDaily": {
+      "status": "ok",
+      "items": 60
+    },
+    "rss/ScienceDaily Strange": {
+      "status": "ok",
+      "items": 60
+    },
+    "rss/NASA News": {
+      "status": "ok",
+      "items": 10
+    },
+    "rss/Smithsonian Smart News": {
+      "status": "ok",
+      "items": 259
+    },
+    "gnews/scientists discover": {
+      "status": "ok",
+      "items": 100
+    },
+    "gnews/first ever": {
+      "status": "ok",
+      "items": 101
+    },
+    "gnews/record broken": {
+      "status": "ok",
+      "items": 100
+    },
+    "gnews/never seen before": {
+      "status": "ok",
+      "items": 100
+    },
+    "gnews/oldest known": {
+      "status": "ok",
+      "items": 100
+    }
+  },
+  "items": [
+    {
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "source": "rss/ScienceDaily",
+      "source_group": "rss/ScienceDaily",
+      "published": 1797390928.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium si",
+      "engagement": 0.39322033898305087,
+      "freshness": 0.7372187817747268,
+      "bonus": 0.5,
+      "malus": 0.0,
+      "score": 86.1,
+      "age_hours": 7.3168938320212895,
+      "category": "Wissenschaft",
+      "matched": [
+        "secret",
+        "discover"
+      ],
+      "also_in": [
+        "gnews/scientists discover"
+      ],
+      "why_short": "Ein Geheimnis erzeugt eine Wissensluecke, die der Short schliesst.",
+      "rank": 1,
+      "age": "7 h"
+    },
+    {
+      "title": "Scientists at CU discover new species of shrew, first new US land mammal discovery in more than 80 years",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGNmTUQ3UTRqRk9tZ2tpVHYwZmYyOHB3eEhDX1hDaHZOMUJpT1A2RFhoLVpmb0lhZEktV1dPMXhveHJfNEJ1dzRjaDVwRXhMSFhScmlCUGI3UGZQTHNuRTB3cnBqZEJqYkE3cWplam5fTFBqQnp3c0FwaFRRVldPNVRLTVdnVmZQTnpKUWZHZ1Z1ZkVEZmxGTlFZLVZodE5QWjYxeXFSNlNGR1RHUHJSTkJWSFFKdEtLZlI5UllHUTVCLW4tOWZSLXdBOWFoMEpaZ0VzVGI5NA?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797374084.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists at CU discover new species of shrew, first new US land mammal discovery in more than 80 years KKTV",
+      "engagement": 0.4818181818181818,
+      "freshness": 0.6066372486217813,
+      "bonus": 0.44,
+      "malus": 0.0,
+      "score": 80.8,
+      "age_hours": 11.995782720910178,
+      "category": "Tiere",
+      "matched": [
+        "first",
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "\"Zum ersten Mal\" ist ein klarer Hook mit Neuigkeitswert.",
+      "rank": 2,
+      "age": "12 h"
+    },
+    {
+      "title": "Tiny fossil hidden in Kansas sandstone may be the oldest known palm flower",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUXhnWVoyTlRyb2ROdmlFNDNkSWVvSFVQY19Bek9fVk1xSDAtMnBaN1dMR1N0dnJLcDU4Nk9OUXdCeHotNTFpaGxwaDRKVmpUaUl5TXRLelBic1JEbTRIMmxGM0ZsZU5iNjVDekg0Z2FDSTBoeTJQemw1aC1uLWJ6a1FZeDJ5eUgxcno5emFLb3pBU0gxRjJ3dWo5MjdwcHJMUzZTT0VvNA?oc=5",
+      "source": "gnews/oldest known",
+      "source_group": "gnews",
+      "published": 1797404363.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Tiny fossil hidden in Kansas sandstone may be the oldest known palm flower Earth.com",
+      "engagement": 0.47878787878787876,
+      "freshness": 0.8612479032939345,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 80.1,
+      "age_hours": 3.584949387576845,
+      "category": "Tiere",
+      "matched": [
+        "hidden",
+        "oldest"
+      ],
+      "also_in": [],
+      "why_short": "Das Aelteste seiner Art laesst sich mit einem Zeitvergleich visualisieren.",
+      "rank": 3,
+      "age": "4 h"
+    },
+    {
+      "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2l6bThlMkhWLWtHY3NTbW9uZkxDcnFrV1M5Tk9wTzh1Z2RFQ0xfVUE4akFUZmQtTTgxbjl0SlFaTUVZWDFrQWpXemJBa1BBU1MwTWE0M0tHb25NcVRCSjlWa0dTVnc0ZzZoVF9zcEFvWU9MM3VDNzkySjQ4S1JUcmctd3p2YkkxSWZ1anh3MFRnS0oxdjdkMA?oc=5",
+      "source": "gnews/oldest known",
+      "source_group": "gnews",
+      "published": 1797416003.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes Open Culture",
+      "engagement": 0.47575757575757577,
+      "freshness": 0.9854561299288213,
+      "bonus": 0.3,
+      "malus": 0.0,
+      "score": 76.0,
+      "age_hours": 0.3516160542435116,
+      "category": "Allgemein",
+      "matched": [
+        "discover",
+        "oldest"
+      ],
+      "also_in": [],
+      "why_short": "Das Aelteste seiner Art laesst sich mit einem Zeitvergleich visualisieren.",
+      "rank": 4,
+      "age": "21 min"
+    },
+    {
+      "title": "Tainan fossil may be world's oldest record of saltwater crocodile",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZVGJoQ0drWEk0SHhmTDhjQWlXMXd2bTF3V0FSTzQzSmpDVHpwRUljUDJiTTNRcFZ3cjVmS08wX3lTUUFtZy0tR1NtN3Fubm84Zm5ZS1FWUQ?oc=5",
+      "source": "gnews/oldest known",
+      "source_group": "gnews",
+      "published": 1797396660.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Tainan fossil may be world's oldest record of saltwater crocodile Focus Taiwan",
+      "engagement": 0.41515151515151516,
+      "freshness": 0.7877866427308163,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 75.4,
+      "age_hours": 5.724671609799067,
+      "category": "Tiere",
+      "matched": [
+        "record",
+        "oldest"
+      ],
+      "also_in": [],
+      "why_short": "Ein Rekord liefert eine starke Zahl fuer die ersten zwei Sekunden.",
+      "rank": 5,
+      "age": "6 h"
+    },
+    {
+      "title": "Scientists Discover the First New Land Mammal in the US in 88 Years",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTlDcFNiLU5KVTdVaENIbUxWWXJYQ1BqeS0wWTNHQzNBOUpqc3VsOUQyLU1EZU1MYXZYZHdiMFpYbmh5MEhIOUtnaFcxZzdPd1VnWUZrN2twZ1pJalIweEZKRGVpQXdwaVNiRnFydkp2T0JweHI5bGRzSmQ3a3pRcS1HU2tYSkc1WVJVTmlDZGdLNXRXMko4Z1RvRkVweUE?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797366948.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists Discover the First New Land Mammal in the US in 88 Years Gizmodo",
+      "engagement": 0.48787878787878786,
+      "freshness": 0.558546797470463,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 72.9,
+      "age_hours": 13.978004943132401,
+      "category": "Tiere",
+      "matched": [
+        "first",
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "\"Zum ersten Mal\" ist ein klarer Hook mit Neuigkeitswert.",
+      "rank": 6,
+      "age": "14 h"
+    },
+    {
+      "title": "Scientists Discover Prehistoric Scorpion the Size of a Coffee Table That Roamed Earth 415 Million Years Ago",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGd1YWhwdkZDMFByYTdLS05NcTcwSWhPeVdZN2gxak1zb3I3UTVPWGJmcUZETmhUdTlFTnNvOGNzb0VDREd1anFVZnBwQ3FVWGE2Tnlia0cxN2VKYnhrWWM1dnBzOFNTejQzNHlfeTdTMmtVdXlOMk9IN0N4SGRqVWtkcU1KUQ?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797382140.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists Discover Prehistoric Scorpion the Size of a Coffee Table That Roamed Earth 415 Million Years Ago Parade Magazine",
+      "engagement": 0.4181818181818182,
+      "freshness": 0.6659214626813577,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 72.5,
+      "age_hours": 9.7580049431324,
+      "category": "Wissenschaft",
+      "matched": [
+        "discover",
+        "million years"
+      ],
+      "also_in": [
+        "rss/ScienceDaily",
+        "rss/ScienceDaily Strange"
+      ],
+      "why_short": "Eine frische Entdeckung wirkt aktuell und teilbar.",
+      "rank": 7,
+      "age": "10 h"
+    },
+    {
+      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "source": "rss/ScienceDaily Strange",
+      "source_group": "rss/ScienceDaily Strange",
+      "published": 1797306578.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncov",
+      "engagement": 0.4745762711864407,
+      "freshness": 0.27771948416743236,
+      "bonus": 0.44,
+      "malus": 0.0,
+      "score": 72.3,
+      "age_hours": 30.747449387576847,
+      "category": "Wissenschaft",
+      "matched": [
+        "bizarre",
+        "impossible"
+      ],
+      "also_in": [
+        "rss/ScienceDaily"
+      ],
+      "why_short": "Ueberraschende Forschung laesst sich in 30 Sekunden erklaeren.",
+      "rank": 8,
+      "age": "31 h"
+    },
+    {
+      "title": "Scientists Discover an Entirely New State of Electricity Never Seen Before",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2twYmhRZjZQeW9RN19fUDUyUjZ0QTBnYTBFYlJhRlVqakczbTIzLWNoS3haODdMZW9Fbjl0djdVYkNkYnQxNE1KNWo5Y2gwbkZIN1pUWVBsYkVWdk95a0NCT1VvZWhuZUlVcEphdE5wZzA0NkZzN21LOTRQYk96NThYM1JZNXJfbjQzcDVvX3VoRF9GVkVDOEJRTkM5a29FYmtFY3Zn?oc=5",
+      "source": "gnews/never seen before",
+      "source_group": "gnews",
+      "published": 1797359853.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists Discover an Entirely New State of Electricity Never Seen Before Gadget Review",
+      "engagement": 0.48787878787878786,
+      "freshness": 0.5145127574542119,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 71.8,
+      "age_hours": 15.948838276465734,
+      "category": "Wissenschaft",
+      "matched": [
+        "never",
+        "discover"
+      ],
+      "also_in": [
+        "gnews/scientists discover"
+      ],
+      "why_short": "\"Noch nie gesehen\" weckt sofort Neugier im Hook.",
+      "rank": 9,
+      "age": "16 h"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "hackernews",
+      "source_group": "hackernews",
+      "published": 1797367724.0,
+      "upvotes": 372,
+      "comments": 106,
+      "summary": "https://news.ycombinator.com/item?id=50910525",
+      "engagement": 0.7594255545462255,
+      "freshness": 0.5635859709355217,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 70.3,
+      "age_hours": 13.762449387576845,
+      "category": "Tech/Privacy",
+      "matched": [
+        "record"
+      ],
+      "also_in": [],
+      "why_short": "Ein Rekord liefert eine starke Zahl fuer die ersten zwei Sekunden.",
+      "rank": 10,
+      "age": "14 h"
+    },
+    {
+      "title": "CU scientists discover first new land mammal from the US in eight decades",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjlQd19sQzZDcDJCNlpaa21pY3pSTjdRYlV0UVRMZnNralRZZk93ZFVjdWtBN2lFWS1yZHgxbmFvdzd5TzNrNHZjM1dmekVNdmRKVm00b0JlbDN0b0ZGb3B5X0ZIRGY5VTdkZVMtcUZVYXRmYnR4TWFiNElzZGY1OVlwMTZUR0Y4Sm1qZGRYWVZrMFh2VlBabHFXbXRKWGxZR0w4RUlR?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797348966.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "CU scientists discover first new land mammal from the US in eight decades University of Colorado Boulder",
+      "engagement": 0.4696969696969697,
+      "freshness": 0.45359893582756045,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 69.5,
+      "age_hours": 18.973004943132402,
+      "category": "Tiere",
+      "matched": [
+        "first",
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "\"Zum ersten Mal\" ist ein klarer Hook mit Neuigkeitswert.",
+      "rank": 11,
+      "age": "19 h"
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "hackernews",
+      "source_group": "hackernews",
+      "published": 1797380819.0,
+      "upvotes": 699,
+      "comments": 177,
+      "summary": "https://news.ycombinator.com/item?id=50912948",
+      "engagement": 0.8295963503024377,
+      "freshness": 0.6558173942911879,
+      "bonus": 0.15,
+      "malus": 0.0,
+      "score": 68.7,
+      "age_hours": 10.124949387576844,
+      "category": "Allgemein",
+      "matched": [
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "Eine frische Entdeckung wirkt aktuell und teilbar.",
+      "rank": 12,
+      "age": "10 h"
+    },
+    {
+      "title": "This Powerful New Telescope Helped Scientists Discover 6,200 Hidden Objects in Our Solar System",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1Z5ZEV5UXg5MUxUY0pRUUF0YnVjdTFScjhwYy16OE9keklOX3ZjcVZ0bzd5Q3k5RElZVTVWWlExcl92cnZhYW9iSkl6d1VDNl9YNmV3QnVTSnJTQUNPc3lGcVlHRjd5RklUT3lCdWhLYTVLWm05VkVuNFZkWHF5dHV6VmhTVEtkV2c1X05wQ0Z1Qm5QNGFzX3V2eUFuT3Y2WGJ1X1VOdUNTMlZhV0xjVmtfYWpRYnMxNWwzZ1JOd2syTm1qX0E?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797265141.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "This Powerful New Telescope Helped Scientists Discover 6,200 Hidden Objects in Our Solar System VICE",
+      "engagement": 0.4484848484848485,
+      "freshness": 0.1719178329204719,
+      "bonus": 0.44,
+      "malus": 0.0,
+      "score": 68.5,
+      "age_hours": 42.25772716535462,
+      "category": "Weltraum",
+      "matched": [
+        "hidden",
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "Etwas Verborgenes laesst sich als Aufdeckung inszenieren.",
+      "rank": 13,
+      "age": "42 h"
+    },
+    {
+      "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+      "source": "rss/ScienceDaily Strange",
+      "source_group": "rss/ScienceDaily Strange",
+      "published": 1797337649.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-sha",
+      "engagement": 0.4694915254237288,
+      "freshness": 0.39791149654055114,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 68.1,
+      "age_hours": 22.11661605424351,
+      "category": "Wissenschaft",
+      "matched": [
+        "bizarre",
+        "million years"
+      ],
+      "also_in": [
+        "rss/ScienceDaily"
+      ],
+      "why_short": "Ueberraschende Forschung laesst sich in 30 Sekunden erklaeren.",
+      "rank": 14,
+      "age": "22 h"
+    },
+    {
+      "title": "When shape becomes signal: New study reveals how related proteins rewire their hidden communication networks",
+      "url": "https://phys.org/news/2026-12-reveals-proteins-rewire-hidden-communication.html",
+      "source": "rss/phys.org",
+      "source_group": "rss/phys.org",
+      "published": 1797415201.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Proteins are often depicted as fixed molecular structures, but in reality, they constantly shift among different shapes that help determine how they function. A new study published in Nature Communications reveals how those subtle movements form internal communication networks that help regulate pro",
+      "engagement": 0.4689655172413793,
+      "freshness": 0.9763510485627863,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 67.5,
+      "age_hours": 0.5743938320212894,
+      "category": "Wissenschaft",
+      "matched": [
+        "hidden"
+      ],
+      "also_in": [],
+      "why_short": "Etwas Verborgenes laesst sich als Aufdeckung inszenieren.",
+      "rank": 15,
+      "age": "34 min"
+    },
+    {
+      "title": "NASA Probe Detects a Never-Before-Seen Structure at the Edge of the Sun's Protective Bubble, Along With Other Odd Features",
+      "url": "https://www.smithsonianmag.com/smart-news/nasa-probe-detects-a-never-before-seen-structure-at-the-edge-of-the-suns-protective-bubble-along-with-other-odd-features-180990057/",
+      "source": "rss/Smithsonian Smart News",
+      "source_group": "rss/Smithsonian Smart News",
+      "published": 1797367022.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "The newly revealed structure might be tied to the solar cycle and seems to give the heliosphere a scalloped edge. It's just one of the new features revealed by the first six months of data captured by the Interstellar Mapping and Acceleration Probe",
+      "engagement": 0.49883720930232556,
+      "freshness": 0.559025387381479,
+      "bonus": 0.29000000000000004,
+      "malus": 0.0,
+      "score": 65.4,
+      "age_hours": 13.957449387576846,
+      "category": "Weltraum",
+      "matched": [
+        "never"
+      ],
+      "also_in": [
+        "gnews/never seen before"
+      ],
+      "why_short": "\"Noch nie gesehen\" weckt sofort Neugier im Hook.",
+      "rank": 16,
+      "age": "14 h"
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source": "hackernews",
+      "source_group": "hackernews",
+      "published": 1797396840.0,
+      "upvotes": 351,
+      "comments": 263,
+      "summary": "https://news.ycombinator.com/item?id=50915069",
+      "engagement": 0.8078203987152556,
+      "freshness": 0.7894295756974471,
+      "bonus": 0.07,
+      "malus": 0.0,
+      "score": 63.1,
+      "age_hours": 5.674671609799067,
+      "category": "Wissenschaft",
+      "matched": [],
+      "also_in": [],
+      "why_short": "Ueberraschende Forschung laesst sich in 30 Sekunden erklaeren.",
+      "rank": 17,
+      "age": "6 h"
+    },
+    {
+      "title": "Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHFHdUNWV0JKMFJFQU5mVUpvRHk5XzIwVUJQbXd0aTMxTEF6UUhaZWJRWW0wQzJEanFIU1REQWpTZHZSWU1DOUsyNFNfN2ZGR19LZVdVSFRvVllpZHhCVEJKdm1XeDNwZlhVLVJENGxZRTk1TzlKMk1DN1UxbE5mMVhlOXBpRnFFaEpHckN4eThJVlZ6Sk1oWUFGSzJDN0ZnVGxOOTdB?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797252494.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection SciTechDaily",
+      "engagement": 0.4909090909090909,
+      "freshness": 0.14850807476369338,
+      "bonus": 0.37,
+      "malus": 0.0,
+      "score": 62.8,
+      "age_hours": 45.77078272091018,
+      "category": "Wissenschaft",
+      "matched": [
+        "discover",
+        "mysterious"
+      ],
+      "also_in": [],
+      "why_short": "Eine frische Entdeckung wirkt aktuell und teilbar.",
+      "rank": 18,
+      "age": "46 h"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "hackernews",
+      "source_group": "hackernews",
+      "published": 1797391599.0,
+      "upvotes": 237,
+      "comments": 154,
+      "summary": "https://news.ycombinator.com/item?id=50914441",
+      "engagement": 0.7512023684914318,
+      "freshness": 0.7429664629508683,
+      "bonus": 0.07,
+      "malus": 0.0,
+      "score": 59.4,
+      "age_hours": 7.130504943132401,
+      "category": "Tech/Privacy",
+      "matched": [],
+      "also_in": [],
+      "why_short": "Tech-Aha-Moment mit direktem Bezug zum eigenen Handy oder PC.",
+      "rank": 19,
+      "age": "7 h"
+    },
+    {
+      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "source": "rss/ScienceDaily",
+      "source_group": "rss/ScienceDaily",
+      "published": 1797252878.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden c",
+      "engagement": 0.4288135593220339,
+      "freshness": 0.1491695795733236,
+      "bonus": 0.35,
+      "malus": 0.0,
+      "score": 58.0,
+      "age_hours": 45.664116054243514,
+      "category": "Weltraum",
+      "matched": [
+        "billion"
+      ],
+      "also_in": [],
+      "why_short": "Eine riesige Zahl laesst sich gut mit einem Groessenvergleich zeigen.",
+      "rank": 20,
+      "age": "46 h"
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "hackernews",
+      "source_group": "hackernews",
+      "published": 1797371854.0,
+      "upvotes": 252,
+      "comments": 290,
+      "summary": "https://news.ycombinator.com/item?id=50911359",
+      "engagement": 0.8015495176881154,
+      "freshness": 0.591180162099562,
+      "bonus": 0.07,
+      "malus": 0.0,
+      "score": 57.8,
+      "age_hours": 12.615227165354623,
+      "category": "Tech/Privacy",
+      "matched": [],
+      "also_in": [],
+      "why_short": "Tech-Aha-Moment mit direktem Bezug zum eigenen Handy oder PC.",
+      "rank": 21,
+      "age": "13 h"
+    },
+    {
+      "title": "World’s oldest known wild bird returns to island nesting ground",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEY2Ym5KdmpoY3hnWmVBTmZnV0F4Sm52eXJMLWptWi1yaW9GUEpqUWdkS09sSWlrOWdjVUt6WWduUWxNV291MjBOdWJDdDR3YnYzNlVoa2VyWGdZNXB2QXNnb2ZBT1VySVFBVC1JekZaLUhGVGFmdlgyMGtoYW1qZnRzcFFMXzJ1NDBseklUWEM5bHpPNHVDQXJDNzlwbG95ZEN1Rg?oc=5",
+      "source": "gnews/oldest known",
+      "source_group": "gnews",
+      "published": 1797358320.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "World’s oldest known wild bird returns to island nesting ground MLive.com",
+      "engagement": 0.5,
+      "freshness": 0.5054642405671651,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 57.1,
+      "age_hours": 16.374671609799066,
+      "category": "Tiere",
+      "matched": [
+        "oldest"
+      ],
+      "also_in": [],
+      "why_short": "Das Aelteste seiner Art laesst sich mit einem Zeitvergleich visualisieren.",
+      "rank": 22,
+      "age": "16 h"
+    },
+    {
+      "title": "World’s oldest known banded bird returns nearly 70 years after Mass. biologist tagged her",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPanNSbzBZWG56bE5McGZzZXBfMmRrUXYyd1h2cUdwUXpERXdycGRscVl5YTFnTXVZYk5WYUt6R0xrRFFsa0swdklpZzhtZ3VYLVFXM3NJUFpIMEJIS3RMNV94d0dxU0REX2hFM3pXVGd4X2RJclR5THlnMzhHOGd0VGNXU2V5ZmtVdGRkLWhqSVQtNGc?oc=5",
+      "source": "gnews/oldest known",
+      "source_group": "gnews",
+      "published": 1797366674.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "World’s oldest known banded bird returns nearly 70 years after Mass. biologist tagged her Yahoo",
+      "engagement": 0.4636363636363636,
+      "freshness": 0.55677828579977,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 56.8,
+      "age_hours": 14.054116054243512,
+      "category": "Tiere",
+      "matched": [
+        "oldest"
+      ],
+      "also_in": [],
+      "why_short": "Das Aelteste seiner Art laesst sich mit einem Zeitvergleich visualisieren.",
+      "rank": 23,
+      "age": "14 h"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "hackernews",
+      "source_group": "hackernews",
+      "published": 1797350612.0,
+      "upvotes": 2208,
+      "comments": 1097,
+      "summary": "https://news.ycombinator.com/item?id=50906571",
+      "engagement": 1.0,
+      "freshness": 0.46232325486817033,
+      "bonus": 0.0,
+      "malus": 0.0,
+      "score": 56.6,
+      "age_hours": 18.515782720910178,
+      "category": "Allgemein",
+      "matched": [],
+      "also_in": [],
+      "why_short": "Viel Engagement in der Quelle zeigt, dass das Thema gerade Leute packt.",
+      "rank": 24,
+      "age": "19 h"
+    },
+    {
+      "title": "Scientists Discover Baboons May Enjoy Learning Just Like Humans",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcm8xaHF5WG9nMWp5Ukp1dVlJZlduMzNzS3NmNmVWaU1VR0RyeWNWZ1BkTXM1SWNZYXVjT1RYTWVmWDFEWmhTME80YjVIM2F6eURjbjhsSTNOSE85Ny04aWJhdVRFS1FHQk1HRFBoNlZ0eEVRTEVFMkpHbkpxaVlJS2ItNFJoa2dNREctblIyZEJvQzg?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797362604.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists Discover Baboons May Enjoy Learning Just Like Humans SciTechDaily",
+      "engagement": 0.4666666666666667,
+      "freshness": 0.5311585841692603,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 56.3,
+      "age_hours": 15.184671609799068,
+      "category": "Wissenschaft",
+      "matched": [
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "Eine frische Entdeckung wirkt aktuell und teilbar.",
+      "rank": 25,
+      "age": "15 h"
+    },
+    {
+      "title": "AMNH Scientists Discover 70+ New Species Across the Globe in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUExRUNJMkhRM3hFbFRhRVFkX1ZndUx6VkhEVWdwVnZyNUQ2amJ3T2oyR3VEVEdIOGd4RTA3TEh2VmNpUnAyT0xDaWR3cmhnLTJwOGFMWGhJUXg0eWRfa3pOcjZ1UTdnUTdsdHVRcUlaY0hfNUcxR1NzaDFCRndJaHUtZV9oMGRZbnpSTm9GNFI4aFpVMUFuc3U3WkdQQlBiaVU1bVNILXd1RDVBSkNFM1o2VW9LRVpwNHdfNDI3WmVZWTAxdUJVQzNqQ3dNVm83MFU4?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797366552.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "AMNH Scientists Discover 70+ New Species Across the Globe in 2026 City Life Org",
+      "engagement": 0.44545454545454544,
+      "freshness": 0.5559926490434383,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 55.9,
+      "age_hours": 14.0880049431324,
+      "category": "Tiere",
+      "matched": [
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "Eine frische Entdeckung wirkt aktuell und teilbar.",
+      "rank": 26,
+      "age": "14 h"
+    },
+    {
+      "title": "Chan Steals Sea Lions’ First-Ever Point in Shootout Loss",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY2hBbUdjM2NES0c0SEROOG9fQXBxaVh3TXpBdDlpaDdyVURjVnlXN2JweEF5Nm9iZDJnQ0xrMGxRZW1iQXFhbERJejlfRmU1LUJlaWw1UHFsaDdMZGRaWjhvVWdzYkRUNVNGbGlGcXpKbDJzZkhHNEU5ZU5KNFplenh2c05RU3BzdllLZ2lrMWY?oc=5",
+      "source": "gnews/first ever",
+      "source_group": "gnews",
+      "published": 1797398319.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Chan Steals Sea Lions’ First-Ever Point in Shootout Loss San Jose Hockey Now",
+      "engagement": 0.461,
+      "freshness": 0.8030594002535538,
+      "bonus": 0.15,
+      "malus": 0.0,
+      "score": 55.8,
+      "age_hours": 5.263838276465734,
+      "category": "Allgemein",
+      "matched": [
+        "first"
+      ],
+      "also_in": [],
+      "why_short": "\"Zum ersten Mal\" ist ein klarer Hook mit Neuigkeitswert.",
+      "rank": 27,
+      "age": "5 h"
+    },
+    {
+      "title": "Scientists Discover Why Everyday Tasks May Get Harder as You Lose Muscle With Age",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWdlUkFWRWR6RnZHX1EybDhxaXN0aWRhZVA0cVZ3d2NpaTBqaDhqUzBYTkxwRS0tZTNJRGxncW5oV0VPanNJdkdnUWEzTEhjRHNjNzVJTUlfUExQY201YmJ2M3RmS1FxaUNKQURIVnJJSnhUaThPLU5JTWdHdnZFdVZKdkNPUjV5c1lmTXl2U2U5bUZhN3hDV0ZtS1JzQkQxdnBnNEoxYnNfR0VvTWNEYWdFX2x2bGs?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797360867.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Scientists Discover Why Everyday Tasks May Get Harder as You Lose Muscle With Age Men's Journal",
+      "engagement": 0.4606060606060606,
+      "freshness": 0.5205867089115636,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 55.7,
+      "age_hours": 15.667171609799068,
+      "category": "Wissenschaft",
+      "matched": [
+        "discover"
+      ],
+      "also_in": [],
+      "why_short": "Eine frische Entdeckung wirkt aktuell und teilbar.",
+      "rank": 28,
+      "age": "16 h"
+    },
+    {
+      "title": "Colorado scientists identify first new U.S. land mammal in 88 years",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHJOYU5CZEFRM2lCRWtXdmJ2c25PTmVsVTNaZGNhVU5EOE53OFRNQ2xxNm9LeE9aenJDNmpFRGFpaldLTzl1S1p4UlFkVTlBcGRMS09UQ0lpZnBkVG96aVlvWUJHdFJhNXV1MTMySnNzVDZzQ3Q5Z0JaTGZLcjhuSFZBckR6d19qbUVKa2hYZ2hBWmZn?oc=5",
+      "source": "gnews/scientists discover",
+      "source_group": "gnews",
+      "published": 1797364759.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "Colorado scientists identify first new U.S. land mammal in 88 years Axios",
+      "engagement": 0.4393939393939394,
+      "freshness": 0.5445734121681339,
+      "bonus": 0.22,
+      "malus": 0.0,
+      "score": 55.4,
+      "age_hours": 14.586060498687957,
+      "category": "Tiere",
+      "matched": [
+        "first"
+      ],
+      "also_in": [],
+      "why_short": "\"Zum ersten Mal\" ist ein klarer Hook mit Neuigkeitswert.",
+      "rank": 29,
+      "age": "15 h"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "source": "rss/ScienceDaily",
+      "source_group": "rss/ScienceDaily",
+      "published": 1797380364.0,
+      "upvotes": 0,
+      "comments": 0,
+      "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and",
+      "engagement": 0.4186440677966102,
+      "freshness": 0.6523728042176227,
+      "bonus": 0.2,
+      "malus": 0.0,
+      "score": 55.1,
+      "age_hours": 10.251338276465734,
+      "category": "Weltraum",
+      "matched": [],
+      "also_in": [],
+      "why_short": "Weltraumthema mit starken Bildern, ideal fuer B-Roll und Grafiken.",
+      "rank": 30,
+      "age": "10 h"
+    }
+  ]
+}
