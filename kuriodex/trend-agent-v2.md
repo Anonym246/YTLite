@@ -150,7 +150,7 @@ Jeder Punkt gibt 1 oder 0. Ein Report besteht mit mindestens 9 von 10 Punkten, w
 3. Bei jeder Idee sind 2 unabhängige Quellen verlinkt, und eine Stichprobe (eine Zahl pro Idee) findet sich in beiden Quellen wieder.
 4. Jede Zahl und jeder Superlativ im Titel stimmt exakt mit den Quellen überein, gerundet höchstens nach unten ("over 16 billion" ist okay, "15 billion" für 16,1 nicht).
 5. Jede Idee hat 3 Hook-Varianten mit höchstens 10 Wörtern, die Kerninfo steht in den ersten 4 bis 6 Wörtern, und kein Hook beginnt mit "Did you know", "Hey" oder einer Begrüßung.
-6. Jedes Skript hat 70 bis 85 Wörter, die Teile Hook, Versprechen, zweiter Beat, Auflösung und Loop sind markiert, und der letzte Satz führt hörbar in den ersten zurück.
+6. Jedes Skript hat 75 bis 110 Wörter, die Teile Hook, Versprechen, zweiter Beat, Auflösung und Loop sind markiert, und der letzte Satz führt hörbar in den ersten zurück.
 7. Jede Idee hat eine Bewertungszeile mit Schnitt mindestens 4,0 und Faktentreue mindestens 4. Wenn Julien oder der Grader eine Idee selbst bewertet, weicht kein Kriterium um mehr als 1 Punkt ab.
 8. Keine Idee wiederholt ein Thema aus "Schon behandelt", jede News ist höchstens 2 Tage alt (Trends höchstens 7), höchstens eine Idee pro Themenfeld, und keine zwei Hooks beginnen gleich.
 9. Alle Visuals gehen ohne eigenes Filmen und ohne fremde Aufnahmen, Songtexte oder Clips, und realistische KI-Bilder sind als KI gekennzeichnet.
