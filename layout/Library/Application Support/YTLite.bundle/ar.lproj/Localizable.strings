@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "تسليط الضوء على الجزء";
 "sb_filler" = "شريحة المشاهد الجانبية";
 
-"SegmentDetected" = "%@ تم اكتشافه";
+"SegmentDetected" = "%@ تم اكتشافه.\n%@";
 "SegmentSkipped" = "%@ تم تخطيه";
 "SkippedToSegment" = "تم تخطيه إلى %@";
 "SkipSegment" = "تخطي";
@@ -630,7 +630,7 @@
 "Disable" = "تعطيل";
 "Disabled" = "معطل";
 "PlaybackSpeed" = "سرعة التشغيل";
-"SpeedPreserved" = "السرعة محفوظة";
+"SpeedPreserved" = "السرعة مقفلة على %@";
 "ResetSpeed" = "إعادة تعيين";
 
 "Toast.Brightness" = "السطوع";
@@ -731,6 +731,22 @@
 
 "DonationReminder" = "دعمك يساعد في تحسين YouTube Plus بشكل أفضل.\n\nيمكنك المساهمة أو اختيار تعطيل هذه الإشعار من إعدادات YouTube Plus. شكراً لك💜";
 
+/* YTLite settings, tabs and alerts */
+"General" = "عام";
+"Advanced" = "متقدم";
+"Version" = "الإصدار";
+"About" = "حول";
+"SelectQuality" = "اختر الجودة";
+"Home" = "الصفحة الرئيسية";
+"Explore" = "استكشاف";
+"ShortsTab" = "مقاطع قصيرة";
+"Subscriptions" = "الاشتراكات";
+"Library" = "المكتبة";
+"TabIsHidden" = "لا يمكن تحديد علامة التبويب المخفية كصفحة بدء";
+"CopyVideoInfo" = "نسخ معلومات الفيديو";
+"AdvancedModeReminder" = "يعرض %@ الآن مجموعة مبسطة من الخيارات. هل تريد تفعيل الوضع المتقدم لعرض جميع الإعدادات؟\n\nيمكنك تغيير ذلك لاحقاً من %@ ← %@.";
+"%@: %@" = "%@: %@";
+
 /* Old localizations (commented out for reference)
 "ExtraSpeedOptions" = "خيارات السرعة الإضافية";
 "ExtraSpeedOptionsDesc" = "يضيف المزيد من خيارات سرعة تشغيل الفيديو إلى قائمة المشغل.";
@@ -749,3 +765,4 @@
 "Show current image" = "عرض الصور الحالية";
 "Show profile picture" = "عرض صورة الملف الشخصي";
 "Show thumbnail" = "عرض الصورة المصغرة";
+*/

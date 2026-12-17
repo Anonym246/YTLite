@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "重點片段";
 "sb_filler" = "填充片段";
 
-"SegmentDetected" = "偵測到 %@";
+"SegmentDetected" = "偵測到 %@。\n%@";
 "SegmentSkipped" = "%@ 已被跳過";
 "SkippedToSegment" = "跳到 %@";
 "SkipSegment" = "跳過";
@@ -630,7 +630,7 @@
 "Disable" = "停用";
 "Disabled" = "已停用";
 "PlaybackSpeed" = "播放速度";
-"SpeedPreserved" = "保持速度";
+"SpeedPreserved" = "速度已鎖定為 %@";
 "ResetSpeed" = "重置播放速度";
 
 "Toast.Brightness" = "亮度";
@@ -730,3 +730,19 @@
 "Conflicts.CloseYT" = "關閉YouTube";
 
 "DonationReminder" = "您的支持有助於讓YouTube Plus變得更好。\n\n你可以在YouTube Plus的設定裡面，選擇捐款或關閉這些通知。謝謝你💜";
+
+/* YTLite settings, tabs and alerts */
+"General" = "一般";
+"Advanced" = "進階";
+"Version" = "版本";
+"About" = "關於";
+"SelectQuality" = "選擇畫質";
+"Home" = "首頁";
+"Explore" = "探索";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "訂閱內容";
+"Library" = "媒體庫";
+"TabIsHidden" = "已隱藏的分頁無法設為啟動頁面";
+"CopyVideoInfo" = "複製影片資訊";
+"AdvancedModeReminder" = "%@ 現在只顯示精簡的選項。要啟用進階模式以查看所有設定嗎？\n\n你可以稍後在 %@ → %@ 中變更。";
+"%@: %@" = "%@：%@";

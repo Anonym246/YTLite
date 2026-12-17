@@ -731,6 +731,22 @@
 
 "DonationReminder" = "皆さんのご支援が YouTube Plus の更なる改善に繋がります。\n\n寄付を行うか、YouTube Plus 設定でこれらの通知を無効にすることもできます。ご支援ありがとうございます💜";
 
+/* YTLite settings, tabs and alerts */
+"General" = "一般";
+"Advanced" = "詳細";
+"Version" = "バージョン";
+"About" = "情報";
+"SelectQuality" = "画質を選択";
+"Home" = "ホーム";
+"Explore" = "探索";
+"ShortsTab" = "ショート";
+"Subscriptions" = "登録チャンネル";
+"Library" = "ライブラリ";
+"TabIsHidden" = "非表示のタブは起動時のページに選択できません";
+"CopyVideoInfo" = "動画の情報をコピー";
+"AdvancedModeReminder" = "%@ は現在、簡易版のオプションを表示しています。詳細モードを有効にしてすべての設定を表示しますか？\n\nこの設定は後から %@ → %@ で変更できます。";
+"%@: %@" = "%@：%@";
+
 /* Old localizations (commented out for reference)
 "ExtraSpeedOptions" = "再生速度の追加オプション";
 "ExtraSpeedOptionsDesc" = "プレーヤーメニューに追加の再生速度オプションを追加します。";
@@ -744,3 +760,4 @@
 "PremiumYTLogo" = "YouTube Premium ロゴに置換";
 "PremiumYTLogoDesc" = "ナビゲーションバーのロゴを「YouTube Premium」に置き換えます。";
 "SpeedLocation" = "再生速度の高速化の起動位置";
+*/

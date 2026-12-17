@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "Highlight";
 "sb_filler" = "Doldurma/Şaka kısmı";
 
-"SegmentDetected" = "%@ detected.\n%@";
+"SegmentDetected" = "%@ tespit edildi.\n%@";
 "SegmentSkipped" = "%@ has been skipped";
 "SkippedToSegment" = "Jumped to %@";
 "SkipSegment" = "Would you like to skip the segment?";
@@ -730,3 +730,19 @@
 "Conflicts.CloseYT" = "YouTube'u Kapat";
 
 "DonationReminder" = "Desteğiniz, YouTube Plus'ı daha da iyi hale getirmeme yardımcı oluyor.\n\nDoğrudan katkıda bulunabilir veya bu bildirimleri YouTube Plus ayarlarında devre dışı bırakabilirsiniz. Teşekkürler💜";
+
+/* YTLite settings, tabs and alerts */
+"General" = "Genel";
+"Advanced" = "Gelişmiş";
+"Version" = "Sürüm";
+"About" = "Hakkında";
+"SelectQuality" = "Kalite seçin";
+"Home" = "Ana sayfa";
+"Explore" = "Keşfet";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "Abonelikler";
+"Library" = "Kütüphane";
+"TabIsHidden" = "Gizli bir sekme başlangıç sayfası olarak seçilemez";
+"CopyVideoInfo" = "Video bilgilerini kopyala";
+"AdvancedModeReminder" = "%@ artık sadeleştirilmiş bir seçenek grubu gösteriyor. Tüm ayarları görmek için Gelişmiş modu etkinleştirmek ister misiniz?\n\nBunu daha sonra %@ → %@ bölümünden değiştirebilirsiniz.";
+"%@: %@" = "%@: %@";

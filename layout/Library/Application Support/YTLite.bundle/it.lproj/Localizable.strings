@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "Segmento In evidenza";
 "sb_filler" = "Segmento Filler";
 
-"SegmentDetected" = "%@ rilevato";
+"SegmentDetected" = "%@ rilevato.\n%@";
 "SegmentSkipped" = "%@ è stato skippato";
 "SkippedToSegment" = "Skippato a %@";
 "SkipSegment" = "Skip";
@@ -630,7 +630,7 @@
 "Disable" = "Disattiva";
 "Disabled" = "Disattivato";
 "PlaybackSpeed" = "Velocità di riproduzione";
-"SpeedPreserved" = "Velocità mantenuta";
+"SpeedPreserved" = "Velocità bloccata a %@";
 "ResetSpeed" = "Reset";
 
 "Toast.Brightness" = "Luminosità";
@@ -731,6 +731,22 @@
 
 "DonationReminder" = "Il tuo supporto aiuta a rendere YouTube Plus ancora migliore.\n\nPuoi contribuire o scegliere di disattivare queste notifiche nelle impostazioni di YouTube Plus. Grazie💜";
 
+/* YTLite settings, tabs and alerts */
+"General" = "Generali";
+"Advanced" = "Avanzate";
+"Version" = "Versione";
+"About" = "Informazioni";
+"SelectQuality" = "Seleziona qualità";
+"Home" = "Home";
+"Explore" = "Esplora";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "Iscrizioni";
+"Library" = "Libreria";
+"TabIsHidden" = "Le tab nascoste non possono essere scelte come Pagina di avvio";
+"CopyVideoInfo" = "Copia info video";
+"AdvancedModeReminder" = "%@ ora mostra un insieme semplificato di opzioni. Vuoi attivare la modalità avanzata per vedere tutte le impostazioni?\n\nPuoi cambiarlo in seguito in %@ → %@.";
+"%@: %@" = "%@: %@";
+
 /* Old localizations (commented out for reference)
 "ExtraSpeedOptions" = "Opzioni di velocità extra";
 "ExtraSpeedOptionsDesc" = "Aggiunge ulteriori opzioni di velocità di riproduzione video al menu del lettore.";
@@ -746,3 +762,4 @@
 "SpeedLocation" = "Zona di attivazione della velocizzazione";
 "TabIsHidden" = "Le tab nascoste non possono essere scelte come Pagina di avvio";
 "TabIsStartupTab" = "La tab selezionata come pagina di avvio non può essere nascosta";
+*/

@@ -523,7 +523,7 @@
 "sb_poi_highlight" = "하이라이트 세그먼트";
 "sb_filler" = "벗어난 주제/농담 세그먼트";
 
-"SegmentDetected" = "%@가 감지됨";
+"SegmentDetected" = "%@가 감지됨.\n%@";
 "SegmentSkipped" = "%@가 건너뛰어짐";
 "SkippedToSegment" = "%@로 건너뛰어짐";
 "SkipSegment" = "건너뛰기";
@@ -630,7 +630,7 @@
 "Disable" = "비활성화";
 "Disabled" = "비활성화됨";
 "PlaybackSpeed" = "재생 속도";
-"SpeedPreserved" = "속도 유지";
+"SpeedPreserved" = "속도가 %@(으)로 고정됨";
 "ResetSpeed" = "재설정";
 
 "Toast.Brightness" = "밝기";
@@ -731,6 +731,22 @@
 
 "DonationReminder" = "여러분의 지원이 YouTube Plus를 더욱 발전시키는 데 도움이 됩니다.\n\nYouTube Plus 설정에서 이 알림을 활성화하거나 비활성화할 수 있습니다. 감사합니다💜";
 
+/* YTLite settings, tabs and alerts */
+"General" = "일반";
+"Advanced" = "고급";
+"Version" = "버전";
+"About" = "정보";
+"SelectQuality" = "화질 선택";
+"Home" = "홈";
+"Explore" = "탐색";
+"ShortsTab" = "Shorts";
+"Subscriptions" = "구독";
+"Library" = "라이브러리";
+"TabIsHidden" = "숨겨진 탭은 시작 페이지로 선택할 수 없습니다";
+"CopyVideoInfo" = "동영상 정보 복사";
+"AdvancedModeReminder" = "이제 %@에는 간소화된 옵션만 표시됩니다. 모든 설정을 보려면 고급 모드를 활성화하시겠습니까?\n\n나중에 %@ → %@에서 변경할 수 있습니다.";
+"%@: %@" = "%@: %@";
+
 /* Old localizations (commented out for reference)
 "ExtraSpeedOptions" = "재생 속도 옵션 추가";
 "ExtraSpeedOptionsDesc" = "플레이어 메뉴에 더 많은 비디오 재생 속도 옵션을 추가합니다.";
@@ -746,3 +762,4 @@
 "SpeedLocation" = "활성화 위치 속도 향상";
 "TabIsHidden" = "숨겨진 탭은 시작 페이지로 선택할 수 없습니다";
 "TabIsStartupTab" = "시작 페이지로 선택된 탭은 숨길 수 없습니다";
+*/
